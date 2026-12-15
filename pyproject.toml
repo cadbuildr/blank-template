@@ -4,11 +4,11 @@ version = "0.1.0"
 description = "A CADbuildr project — parametric CAD as Python code."
 requires-python = ">=3.10"
 dependencies = [
-    "cadbuildr-foundation>=0.2.8,<0.3.0",
+    "cadbuildr-foundation>=0.4.1,<0.5.0",
 ]
 
 [tool.cadbuildr.dependencies]
-cadbuildr-foundation = "^0.2.8"
+cadbuildr-foundation = "^0.4.1"
 
 [build-system]
 requires = ["hatchling"]
